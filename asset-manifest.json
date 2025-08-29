@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/saicc419/my-portfolio.git/static/css/main.f855e6bc.css",
+    "main.js": "/saicc419/my-portfolio.git/static/js/main.55a9955e.js",
+    "static/js/453.438d9e50.chunk.js": "/saicc419/my-portfolio.git/static/js/453.438d9e50.chunk.js",
+    "static/media/logo.svg": "/saicc419/my-portfolio.git/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
+    "index.html": "/saicc419/my-portfolio.git/index.html",
+    "main.f855e6bc.css.map": "/saicc419/my-portfolio.git/static/css/main.f855e6bc.css.map",
+    "main.55a9955e.js.map": "/saicc419/my-portfolio.git/static/js/main.55a9955e.js.map",
+    "453.438d9e50.chunk.js.map": "/saicc419/my-portfolio.git/static/js/453.438d9e50.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f855e6bc.css",
+    "static/js/main.55a9955e.js"
+  ]
+}
